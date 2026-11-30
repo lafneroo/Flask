@@ -1,6 +1,6 @@
 import os
 from flask import Flask
-from Flask.flaskr.db import init_app
+from flaskr.db import init_app
 from . import db, auth, blog
 
 
